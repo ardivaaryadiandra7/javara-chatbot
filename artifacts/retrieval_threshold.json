@@ -1,0 +1,8 @@
+{
+  "k": 4,
+  "threshold_main": 0.3625,
+  "threshold_strict": 0.2665,
+  "n_pos": 30,
+  "n_ooc": 15,
+  "n_unans": 10
+}

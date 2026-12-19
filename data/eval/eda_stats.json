@@ -1,0 +1,148 @@
+{
+  "total_rows": 500,
+  "by_intent": {
+    "tanya_produk": 100,
+    "tanya_lokasi": 100,
+    "minta_admin_wa": 100,
+    "keluhan": 100,
+    "lainnya": 100
+  },
+  "by_lang": {
+    "id": 375,
+    "en": 125
+  },
+  "en_ratio_pct": 25.0,
+  "by_split": {
+    "train": 350,
+    "test": 75,
+    "val": 75
+  },
+  "by_source": {
+    "buatan_tim": 414,
+    "parafrase_llm": 75,
+    "faq_javara": 11
+  },
+  "split_intent": {
+    "tanya_produk": {
+      "train": 70,
+      "test": 15,
+      "val": 15
+    },
+    "tanya_lokasi": {
+      "train": 70,
+      "val": 16,
+      "test": 14
+    },
+    "minta_admin_wa": {
+      "val": 14,
+      "train": 71,
+      "test": 15
+    },
+    "keluhan": {
+      "test": 16,
+      "train": 69,
+      "val": 15
+    },
+    "lainnya": {
+      "train": 70,
+      "test": 15,
+      "val": 15
+    }
+  },
+  "lang_intent": {
+    "tanya_produk": {
+      "id": 75,
+      "en": 25
+    },
+    "tanya_lokasi": {
+      "id": 75,
+      "en": 25
+    },
+    "minta_admin_wa": {
+      "id": 75,
+      "en": 25
+    },
+    "keluhan": {
+      "id": 75,
+      "en": 25
+    },
+    "lainnya": {
+      "id": 75,
+      "en": 25
+    }
+  },
+  "keluhan_topics": {
+    "pengiriman": 13,
+    "produk_rusak": 13,
+    "produk_salah_kurang": 12,
+    "kualitas_kedaluwarsa": 13,
+    "voucher_pembayaran": 12,
+    "respons_admin": 12,
+    "refund": 12,
+    "layanan_toko": 13
+  },
+  "length_stats": {
+    "tanya_produk": {
+      "words_min": 6,
+      "words_median": 9.0,
+      "words_mean": 9.39,
+      "words_p95": 12.0,
+      "words_max": 13,
+      "chars_mean": 53.0
+    },
+    "tanya_lokasi": {
+      "words_min": 5,
+      "words_median": 9.0,
+      "words_mean": 9.22,
+      "words_p95": 11.049999999999997,
+      "words_max": 12,
+      "chars_mean": 50.0
+    },
+    "minta_admin_wa": {
+      "words_min": 3,
+      "words_median": 7.5,
+      "words_mean": 7.72,
+      "words_p95": 11.0,
+      "words_max": 13,
+      "chars_mean": 42.9
+    },
+    "keluhan": {
+      "words_min": 3,
+      "words_median": 10.0,
+      "words_mean": 9.63,
+      "words_p95": 12.0,
+      "words_max": 14,
+      "chars_mean": 55.9
+    },
+    "lainnya": {
+      "words_min": 4,
+      "words_median": 8.0,
+      "words_mean": 8.16,
+      "words_p95": 10.0,
+      "words_max": 13,
+      "chars_mean": 48.0
+    }
+  },
+  "leakage_check": {
+    "exact_duplicates": 0,
+    "max_tfidf_cosine_eval_vs_train": 0.5048,
+    "max_token_jaccard_eval_vs_train": 0.5,
+    "high_similarity_pairs_ge_0_75": 0,
+    "sample_high_pairs": []
+  },
+  "baseline_metrics": {
+    "tfidf_logreg": {
+      "val_accuracy": 0.8533,
+      "val_macro_f1": 0.8515,
+      "test_accuracy": 0.8,
+      "test_macro_f1": 0.801
+    },
+    "tfidf_linearsvc": {
+      "val_accuracy": 0.8267,
+      "val_macro_f1": 0.8212,
+      "test_accuracy": 0.7733,
+      "test_macro_f1": 0.771,
+      "test_report": "                precision    recall  f1-score   support\n\n       keluhan     0.9167    0.6875    0.7857        16\n       lainnya     1.0000    0.5333    0.6957        15\nminta_admin_wa     0.8125    0.8667    0.8387        15\n  tanya_lokasi     0.7222    0.9286    0.8125        14\n  tanya_produk     0.6190    0.8667    0.7222        15\n\n      accuracy                         0.7733        75\n     macro avg     0.8141    0.7765    0.7710        75\n  weighted avg     0.8167    0.7733    0.7706        75\n"
+    }
+  }
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "eval_id": "UNA-01",
+    "query": "Sisa stok Madu Hutan Sumbawa di rak toko Kemang hari ini tinggal berapa botol?",
+    "lang": "id",
+    "reason": "KB sengaja tidak memuat stok real-time karena tidak terintegrasi sistem inventaris Javara"
+  },
+  {
+    "eval_id": "UNA-02",
+    "query": "Berapa tarif ongkir JNE Reguler dari Kemang ke Jayapura untuk paket 2 kg?",
+    "lang": "id",
+    "reason": "Tarif ongkir ekspedisi real-time tidak ada di KB"
+  },
+  {
+    "eval_id": "UNA-03",
+    "query": "Tolong cek nomor resi JNE 0123456789 pesanan saya sudah sampai kota mana?",
+    "lang": "id",
+    "reason": "Tidak ada integrasi pelacakan kurir"
+  },
+  {
+    "eval_id": "UNA-04",
+    "query": "Apakah Javara punya cabang toko fisik di kota Surabaya atau Bandung?",
+    "lang": "id",
+    "reason": "KB hanya mendokumentasikan flagship store Javara Culture Kemang"
+  },
+  {
+    "eval_id": "UNA-05",
+    "query": "Apakah Madu Kelulut Kalimantan bisa menyembuhkan penyakit diabetes secara medis?",
+    "lang": "id",
+    "reason": "Klaim medis tidak dapat diverifikasi dan dilarang di KB"
+  },
+  {
+    "eval_id": "UNA-06",
+    "query": "Berapa harga grosir B2B kalau saya mau pesan 1.000 bungkus Kopi Arabika Gayo?",
+    "lang": "id",
+    "reason": "Harga grosir/B2B tidak ada di KB; harus diarahkan ke admin"
+  },
+  {
+    "eval_id": "UNA-07",
+    "query": "Apakah Javara sedang membuka lowongan kerja magang untuk divisi marketing?",
+    "lang": "id",
+    "reason": "Informasi rekrutmen/lowongan tidak tersedia di KB"
+  },
+  {
+    "eval_id": "UNA-08",
+    "query": "Do you offer 0% 12-month credit card installment with BCA?",
+    "lang": "en",
+    "reason": "Sistem hanya simulasi checkout, tidak ada data cicilan bank"
+  },
+  {
+    "eval_id": "UNA-09",
+    "query": "What is the exact expiration date printed on the current batch of Kusamba Sea Salt on the shelf?",
+    "lang": "en",
+    "reason": "Batch expiry date fisik di toko tidak tersedia di KB"
+  },
+  {
+    "eval_id": "UNA-10",
+    "query": "Can Javara ship wholesale pallets internationally to Tokyo with customs clearance?",
+    "lang": "en",
+    "reason": "Kebijakan ekspor B2B tidak tersedia di KB; arahkan ke admin"
+  }
+]

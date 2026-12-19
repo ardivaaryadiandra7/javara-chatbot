@@ -1,0 +1,31 @@
+eval_id,query,lang,expected_type,expected_ids,notes
+RET-01,Berapa harga Kopi Arabika Gayo Organik 250g?,id,produk,prd-024,Lookup harga produk kopi spesifik
+RET-02,Ada mie sayur organik yang tidak digoreng buat anak-anak?,id,produk,prd-001|prd-005|prd-006,Rekomendasi kategori Noodles & Pasta
+RET-03,Bedanya Garam Laut Kusamba dan Garam Laut Amed Bali apa?,id,produk,prd-002|prd-019,Perbandingan dua produk garam Bali
+RET-04,Rekomendasi pemanis alami selain gula pasir putih dong,id,produk,prd-003|prd-007|prd-015|prd-016,Rekomendasi Natural Sweeteners
+RET-05,Minyak kemiri alami itu dipakai buat masak atau perawatan rambut?,id,produk,prd-040,Kegunaan khusus minyak kemiri
+RET-06,Produk apa yang cocok buat hadiah pecinta kopi atau madu?,id,produk,prd-017|prd-018|prd-024|prd-026|faq-07,Rekomendasi hampers/hadiah
+RET-07,Ada beras lokal alternatif selain beras putih seperti beras hitam atau sorgum?,id,produk,prd-009|prd-010|prd-011|prd-014,Kategori Rice & Grains
+RET-08,Minyak goreng kelapa organik kemasan berapa ml dan harganya berapa?,id,produk,prd-004,Detail ukuran & harga simulasi
+RET-09,Cemilan sehat dari kelapa panggang atau kacang mete ada apa aja?,id,produk,prd-008|prd-033,Healthy Snacks
+RET-10,Sambal khas Bali dan Padang yang tersedia apa saja?,id,produk,prd-035|prd-036,Sauces & Sambal
+RET-11,Ada jahe merah bubuk dan kunyit bubuk organik?,id,produk,prd-021|prd-022,Rempah bubuk untuk jamu
+RET-12,Coklat batang dark 70% berasal dari daerah mana dan berapa gram?,id,produk,prd-030,Asal & berat produk coklat
+RET-13,Kecap manis organik dan saus tomat organik ukurannya berapa ml?,id,produk,prd-038|prd-039,Sauces & condiments
+RET-14,Teh organik apa saja yang ada di katalog Javara?,id,produk,prd-028|prd-029,Produk teh
+RET-15,What is the price of Organic Coconut Blossom Sugar 250g?,en,produk,prd-003,EN product price lookup
+RET-16,Do you sell Sumbawa forest honey and Kelulut honey?,en,produk,prd-017|prd-018,EN honey inquiry
+RET-17,Which coffee options from Aceh or Flores are in the catalog?,en,produk,prd-024|prd-026,EN regional coffee lookup
+RET-18,Tell me about Organic Toasted Coconut Chips,en,produk,prd-008,EN snack detail
+RET-19,Bagaimana cara memesan produk dan pakai voucher di website ini?,id,faq,faq-01|faq-03,FAQ pemesanan & voucher
+RET-20,Minimal belanja buat pakai voucher JAVARA10 dan HEMAT15K berapa?,id,faq,faq-03,FAQ syarat voucher
+RET-21,Bisa pilih ambil sendiri di toko atau kirim ke rumah?,id,faq,faq-02,FAQ metode checkout
+RET-22,Apakah checkout di website ini memotong saldo asli?,id,faq,faq-08,FAQ simulasi pembayaran
+RET-23,Bagaimana cara melihat konfirmasi email setelah checkout?,id,faq,faq-05,FAQ test mailer
+RET-24,Bagaimana cara menyimpan sambal dan bahan kering agar awet?,id,faq,faq-10,FAQ penyimpanan
+RET-25,How do I contact the store admin on WhatsApp?,en,faq,faq-04|store-kemang,EN FAQ admin contact
+RET-26,What voucher codes work at checkout?,en,faq,faq-03,EN FAQ vouchers
+RET-27,Alamat lengkap dan jam buka Javara Culture Kemang di mana?,id,lokasi,store-kemang|faq-11,Lokasi & jam buka
+RET-28,Patokan jalan masuk ke Javara Kemang dari Jl. Kemang Raya gimana?,id,lokasi,store-kemang,Patokan arah toko
+RET-29,Where is Javara Culture Kemang and what are the opening hours?,en,lokasi,store-kemang|faq-11,EN store location & hours
+RET-30,Minta link Google Maps toko Javara Jakarta Selatan dong,id,lokasi,store-kemang,Link Google Maps

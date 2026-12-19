@@ -1,0 +1,22 @@
+# Environment & Kredensial
+.env
+.venv/
+venv/
+env/
+
+# Editor / IDE
+.vscode/
+.idea/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# # Database & Hasil Model/Build
+# chroma_db/
+# artifacts/
+
+# File Sistem Operasi
+.DS_Store
+Thumbs.db

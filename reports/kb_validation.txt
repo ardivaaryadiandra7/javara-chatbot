@@ -1,0 +1,9 @@
+[WARN] (lokasi) Nomor WhatsApp masih CONTOH (lihat catatan_kontak). Ganti dengan nomor yang benar sebelum demo.
+[INFO] (produk) 40 baris, panjang teks per baris min/rata-rata/maks = 828/922/1028 karakter
+[INFO] (produk) Jumlah per kategori: Herbs & Spices=6, Natural Sweeteners=6, Healthy Snacks=6, Rice & Grains=6, Coffee & Tea=6, Sauces & Sambal=5, Noodles & Pasta=3, Oils & Condiments=2
+[INFO] (faq) 12 baris, panjang teks per baris min/rata-rata/maks = 508/590/673 karakter
+[INFO] (faq) Topik: cara_pemesanan=1, metode_pengiriman=1, voucher=1, kontak_admin=1, konfirmasi_email=1, produk_organik=1, rekomendasi_hadiah=1, pembayaran_simulasi=1, akun_pelanggan=1, penyimpanan_produk=1, lokasi_kunjungan=1, keluhan_tindak_lanjut=1
+[INFO] (lokasi) 1 baris, panjang teks per baris min/rata-rata/maks = 890/890/890 karakter
+
+Ringkasan: 0 ERROR, 1 WARN
+HASIL: LOLOS - lanjut ke s02.

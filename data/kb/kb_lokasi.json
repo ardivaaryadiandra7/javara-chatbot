@@ -1,0 +1,16 @@
+[
+  {
+    "store_id": "store-kemang",
+    "nama_toko": "Javara Culture Kemang",
+    "alamat": "Jl. Kemang Utara A No. 3, Bangka, Kec. Mampang Prapatan, Kota Jakarta Selatan, DKI Jakarta 12730",
+    "jam_buka": "Senin - Minggu, 09.00 - 20.00 WIB",
+    "jam_buka_en": "Monday - Sunday, 09:00 AM - 08:00 PM WIB",
+    "patokan_arah": "Masuk lewat Jl. Kemang Utara A dari arah Jl. Kemang Raya. Bangunannya bernuansa kayu dengan banyak tanaman tropis di sisi kiri jalan, sekitar 200 meter dari simpang Kemang Utara.",
+    "patokan_arah_en": "Turn onto Jl. Kemang Utara A from Jl. Kemang Raya. Look for the wood-accented building surrounded by tropical plants on the left side, about 200 meters from the junction.",
+    "link_maps": "https://maps.google.com/?q=Javara+Culture+Kemang+Jakarta+Selatan",
+    "no_wa_admin": "628111234567",
+    "link_wa_admin": "https://wa.me/628111234567?text=Halo%20Admin%20Javara,%20saya%20ingin%20bertanya%20seputar%20produk%20dan%20pemesanan",
+    "catatan_kontak": "Nomor WhatsApp ini (628111234567) hanya contoh untuk uji coba proyek Capstone, bukan nomor resmi toko Javara.",
+    "source": "informasi_publik_javara_flagship_store"
+  }
+]

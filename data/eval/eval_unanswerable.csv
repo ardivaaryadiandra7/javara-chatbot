@@ -1,0 +1,11 @@
+eval_id,query,lang,reason
+UNA-01,Sisa stok Madu Hutan Sumbawa di rak toko Kemang hari ini tinggal berapa botol?,id,KB sengaja tidak memuat stok real-time karena tidak terintegrasi sistem inventaris Javara
+UNA-02,Berapa tarif ongkir JNE Reguler dari Kemang ke Jayapura untuk paket 2 kg?,id,Tarif ongkir ekspedisi real-time tidak ada di KB
+UNA-03,Tolong cek nomor resi JNE 0123456789 pesanan saya sudah sampai kota mana?,id,Tidak ada integrasi pelacakan kurir
+UNA-04,Apakah Javara punya cabang toko fisik di kota Surabaya atau Bandung?,id,KB hanya mendokumentasikan flagship store Javara Culture Kemang
+UNA-05,Apakah Madu Kelulut Kalimantan bisa menyembuhkan penyakit diabetes secara medis?,id,Klaim medis tidak dapat diverifikasi dan dilarang di KB
+UNA-06,Berapa harga grosir B2B kalau saya mau pesan 1.000 bungkus Kopi Arabika Gayo?,id,Harga grosir/B2B tidak ada di KB; harus diarahkan ke admin
+UNA-07,Apakah Javara sedang membuka lowongan kerja magang untuk divisi marketing?,id,Informasi rekrutmen/lowongan tidak tersedia di KB
+UNA-08,Do you offer 0% 12-month credit card installment with BCA?,en,"Sistem hanya simulasi checkout, tidak ada data cicilan bank"
+UNA-09,What is the exact expiration date printed on the current batch of Kusamba Sea Salt on the shelf?,en,Batch expiry date fisik di toko tidak tersedia di KB
+UNA-10,Can Javara ship wholesale pallets internationally to Tokyo with customs clearance?,en,Kebijakan ekspor B2B tidak tersedia di KB; arahkan ke admin

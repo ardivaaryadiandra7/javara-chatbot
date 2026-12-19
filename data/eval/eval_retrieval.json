@@ -1,0 +1,326 @@
+[
+  {
+    "eval_id": "RET-01",
+    "query": "Berapa harga Kopi Arabika Gayo Organik 250g?",
+    "lang": "id",
+    "expected_type": "produk",
+    "expected_ids": [
+      "prd-024"
+    ],
+    "notes": "Lookup harga produk kopi spesifik"
+  },
+  {
+    "eval_id": "RET-02",
+    "query": "Ada mie sayur organik yang tidak digoreng buat anak-anak?",
+    "lang": "id",
+    "expected_type": "produk",
+    "expected_ids": [
+      "prd-001",
+      "prd-005",
+      "prd-006"
+    ],
+    "notes": "Rekomendasi kategori Noodles & Pasta"
+  },
+  {
+    "eval_id": "RET-03",
+    "query": "Bedanya Garam Laut Kusamba dan Garam Laut Amed Bali apa?",
+    "lang": "id",
+    "expected_type": "produk",
+    "expected_ids": [
+      "prd-002",
+      "prd-019"
+    ],
+    "notes": "Perbandingan dua produk garam Bali"
+  },
+  {
+    "eval_id": "RET-04",
+    "query": "Rekomendasi pemanis alami selain gula pasir putih dong",
+    "lang": "id",
+    "expected_type": "produk",
+    "expected_ids": [
+      "prd-003",
+      "prd-007",
+      "prd-015",
+      "prd-016"
+    ],
+    "notes": "Rekomendasi Natural Sweeteners"
+  },
+  {
+    "eval_id": "RET-05",
+    "query": "Minyak kemiri alami itu dipakai buat masak atau perawatan rambut?",
+    "lang": "id",
+    "expected_type": "produk",
+    "expected_ids": [
+      "prd-040"
+    ],
+    "notes": "Kegunaan khusus minyak kemiri"
+  },
+  {
+    "eval_id": "RET-06",
+    "query": "Produk apa yang cocok buat hadiah pecinta kopi atau madu?",
+    "lang": "id",
+    "expected_type": "produk",
+    "expected_ids": [
+      "prd-017",
+      "prd-018",
+      "prd-024",
+      "prd-026",
+      "faq-07"
+    ],
+    "notes": "Rekomendasi hampers/hadiah"
+  },
+  {
+    "eval_id": "RET-07",
+    "query": "Ada beras lokal alternatif selain beras putih seperti beras hitam atau sorgum?",
+    "lang": "id",
+    "expected_type": "produk",
+    "expected_ids": [
+      "prd-009",
+      "prd-010",
+      "prd-011",
+      "prd-014"
+    ],
+    "notes": "Kategori Rice & Grains"
+  },
+  {
+    "eval_id": "RET-08",
+    "query": "Minyak goreng kelapa organik kemasan berapa ml dan harganya berapa?",
+    "lang": "id",
+    "expected_type": "produk",
+    "expected_ids": [
+      "prd-004"
+    ],
+    "notes": "Detail ukuran & harga simulasi"
+  },
+  {
+    "eval_id": "RET-09",
+    "query": "Cemilan sehat dari kelapa panggang atau kacang mete ada apa aja?",
+    "lang": "id",
+    "expected_type": "produk",
+    "expected_ids": [
+      "prd-008",
+      "prd-033"
+    ],
+    "notes": "Healthy Snacks"
+  },
+  {
+    "eval_id": "RET-10",
+    "query": "Sambal khas Bali dan Padang yang tersedia apa saja?",
+    "lang": "id",
+    "expected_type": "produk",
+    "expected_ids": [
+      "prd-035",
+      "prd-036"
+    ],
+    "notes": "Sauces & Sambal"
+  },
+  {
+    "eval_id": "RET-11",
+    "query": "Ada jahe merah bubuk dan kunyit bubuk organik?",
+    "lang": "id",
+    "expected_type": "produk",
+    "expected_ids": [
+      "prd-021",
+      "prd-022"
+    ],
+    "notes": "Rempah bubuk untuk jamu"
+  },
+  {
+    "eval_id": "RET-12",
+    "query": "Coklat batang dark 70% berasal dari daerah mana dan berapa gram?",
+    "lang": "id",
+    "expected_type": "produk",
+    "expected_ids": [
+      "prd-030"
+    ],
+    "notes": "Asal & berat produk coklat"
+  },
+  {
+    "eval_id": "RET-13",
+    "query": "Kecap manis organik dan saus tomat organik ukurannya berapa ml?",
+    "lang": "id",
+    "expected_type": "produk",
+    "expected_ids": [
+      "prd-038",
+      "prd-039"
+    ],
+    "notes": "Sauces & condiments"
+  },
+  {
+    "eval_id": "RET-14",
+    "query": "Teh organik apa saja yang ada di katalog Javara?",
+    "lang": "id",
+    "expected_type": "produk",
+    "expected_ids": [
+      "prd-028",
+      "prd-029"
+    ],
+    "notes": "Produk teh"
+  },
+  {
+    "eval_id": "RET-15",
+    "query": "What is the price of Organic Coconut Blossom Sugar 250g?",
+    "lang": "en",
+    "expected_type": "produk",
+    "expected_ids": [
+      "prd-003"
+    ],
+    "notes": "EN product price lookup"
+  },
+  {
+    "eval_id": "RET-16",
+    "query": "Do you sell Sumbawa forest honey and Kelulut honey?",
+    "lang": "en",
+    "expected_type": "produk",
+    "expected_ids": [
+      "prd-017",
+      "prd-018"
+    ],
+    "notes": "EN honey inquiry"
+  },
+  {
+    "eval_id": "RET-17",
+    "query": "Which coffee options from Aceh or Flores are in the catalog?",
+    "lang": "en",
+    "expected_type": "produk",
+    "expected_ids": [
+      "prd-024",
+      "prd-026"
+    ],
+    "notes": "EN regional coffee lookup"
+  },
+  {
+    "eval_id": "RET-18",
+    "query": "Tell me about Organic Toasted Coconut Chips",
+    "lang": "en",
+    "expected_type": "produk",
+    "expected_ids": [
+      "prd-008"
+    ],
+    "notes": "EN snack detail"
+  },
+  {
+    "eval_id": "RET-19",
+    "query": "Bagaimana cara memesan produk dan pakai voucher di website ini?",
+    "lang": "id",
+    "expected_type": "faq",
+    "expected_ids": [
+      "faq-01",
+      "faq-03"
+    ],
+    "notes": "FAQ pemesanan & voucher"
+  },
+  {
+    "eval_id": "RET-20",
+    "query": "Minimal belanja buat pakai voucher JAVARA10 dan HEMAT15K berapa?",
+    "lang": "id",
+    "expected_type": "faq",
+    "expected_ids": [
+      "faq-03"
+    ],
+    "notes": "FAQ syarat voucher"
+  },
+  {
+    "eval_id": "RET-21",
+    "query": "Bisa pilih ambil sendiri di toko atau kirim ke rumah?",
+    "lang": "id",
+    "expected_type": "faq",
+    "expected_ids": [
+      "faq-02"
+    ],
+    "notes": "FAQ metode checkout"
+  },
+  {
+    "eval_id": "RET-22",
+    "query": "Apakah checkout di website ini memotong saldo asli?",
+    "lang": "id",
+    "expected_type": "faq",
+    "expected_ids": [
+      "faq-08"
+    ],
+    "notes": "FAQ simulasi pembayaran"
+  },
+  {
+    "eval_id": "RET-23",
+    "query": "Bagaimana cara melihat konfirmasi email setelah checkout?",
+    "lang": "id",
+    "expected_type": "faq",
+    "expected_ids": [
+      "faq-05"
+    ],
+    "notes": "FAQ test mailer"
+  },
+  {
+    "eval_id": "RET-24",
+    "query": "Bagaimana cara menyimpan sambal dan bahan kering agar awet?",
+    "lang": "id",
+    "expected_type": "faq",
+    "expected_ids": [
+      "faq-10"
+    ],
+    "notes": "FAQ penyimpanan"
+  },
+  {
+    "eval_id": "RET-25",
+    "query": "How do I contact the store admin on WhatsApp?",
+    "lang": "en",
+    "expected_type": "faq",
+    "expected_ids": [
+      "faq-04",
+      "store-kemang"
+    ],
+    "notes": "EN FAQ admin contact"
+  },
+  {
+    "eval_id": "RET-26",
+    "query": "What voucher codes work at checkout?",
+    "lang": "en",
+    "expected_type": "faq",
+    "expected_ids": [
+      "faq-03"
+    ],
+    "notes": "EN FAQ vouchers"
+  },
+  {
+    "eval_id": "RET-27",
+    "query": "Alamat lengkap dan jam buka Javara Culture Kemang di mana?",
+    "lang": "id",
+    "expected_type": "lokasi",
+    "expected_ids": [
+      "store-kemang",
+      "faq-11"
+    ],
+    "notes": "Lokasi & jam buka"
+  },
+  {
+    "eval_id": "RET-28",
+    "query": "Patokan jalan masuk ke Javara Kemang dari Jl. Kemang Raya gimana?",
+    "lang": "id",
+    "expected_type": "lokasi",
+    "expected_ids": [
+      "store-kemang"
+    ],
+    "notes": "Patokan arah toko"
+  },
+  {
+    "eval_id": "RET-29",
+    "query": "Where is Javara Culture Kemang and what are the opening hours?",
+    "lang": "en",
+    "expected_type": "lokasi",
+    "expected_ids": [
+      "store-kemang",
+      "faq-11"
+    ],
+    "notes": "EN store location & hours"
+  },
+  {
+    "eval_id": "RET-30",
+    "query": "Minta link Google Maps toko Javara Jakarta Selatan dong",
+    "lang": "id",
+    "expected_type": "lokasi",
+    "expected_ids": [
+      "store-kemang"
+    ],
+    "notes": "Link Google Maps"
+  }
+]

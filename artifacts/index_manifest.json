@@ -1,0 +1,10 @@
+{
+  "collection": "javara_kb",
+  "fingerprint": "gemini-embedding-001|768",
+  "n_docs": 53,
+  "types": {
+    "produk": 40,
+    "faq": 12,
+    "lokasi": 1
+  }
+}

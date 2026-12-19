@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chatbot MVP</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="chat-container">
+    <div class="chat-header">
+      <h3>Asisten Virtual</h3>
+      <select id="lang-select" title="Pilih Bahasa">
+        <option value="">Auto</option>
+        <option value="id">ID</option>
+        <option value="en">EN</option>
+      </select>
+    </div>
+
+    <div id="chat-box" class="chat-box">
+      <div class="message bot">
+        <p>Halo! Ada yang bisa saya bantu?</p>
+      </div>
+    </div>
+
+    <form id="chat-form" class="chat-input-area">
+      <input 
+        type="text" 
+        id="user-input" 
+        placeholder="Ketik pertanyaan Anda..." 
+        autocomplete="off" 
+        required
+      />
+      <button type="submit" id="send-btn">Kirim</button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

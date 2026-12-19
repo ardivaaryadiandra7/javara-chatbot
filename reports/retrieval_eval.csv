@@ -1,0 +1,31 @@
+query,lang,expected,exp_type,first_rank,top1_id,top1_distance,top3,hit1,hit3,hitk
+Berapa harga Kopi Arabika Gayo Organik 250g?,id,prd-024,produk,1,prd-024,0.2263,prd-024;prd-026;prd-027,True,True,True
+Ada mie sayur organik yang tidak digoreng buat anak-anak?,id,prd-001;prd-005;prd-006,produk,1,prd-006,0.2195,prd-006;prd-001;prd-005,True,True,True
+Bedanya Garam Laut Kusamba dan Garam Laut Amed Bali apa?,id,prd-002;prd-019,produk,1,prd-002,0.2551,prd-002;prd-019;faq-07,True,True,True
+Rekomendasi pemanis alami selain gula pasir putih dong,id,prd-003;prd-007;prd-015;prd-016,produk,1,prd-003,0.2607,prd-003;prd-007;prd-015,True,True,True
+Minyak kemiri alami itu dipakai buat masak atau perawatan rambut?,id,prd-040,produk,1,prd-040,0.2428,prd-040;prd-023;prd-004,True,True,True
+Produk apa yang cocok buat hadiah pecinta kopi atau madu?,id,prd-017;prd-018;prd-024;prd-026;faq-07,produk,1,faq-07,0.1979,faq-07;prd-017;prd-018,True,True,True
+Ada beras lokal alternatif selain beras putih seperti beras hitam atau sorgum?,id,prd-009;prd-010;prd-011;prd-014,produk,1,prd-014,0.2445,prd-014;prd-010;prd-011,True,True,True
+Minyak goreng kelapa organik kemasan berapa ml dan harganya berapa?,id,prd-004,produk,1,prd-004,0.2456,prd-004;prd-008;prd-040,True,True,True
+Cemilan sehat dari kelapa panggang atau kacang mete ada apa aja?,id,prd-008;prd-033,produk,1,prd-033,0.2298,prd-033;prd-008;prd-032,True,True,True
+Sambal khas Bali dan Padang yang tersedia apa saja?,id,prd-035;prd-036,produk,1,prd-036,0.256,prd-036;prd-035;prd-037,True,True,True
+Ada jahe merah bubuk dan kunyit bubuk organik?,id,prd-021;prd-022,produk,1,prd-022,0.2179,prd-022;prd-021;prd-005,True,True,True
+Coklat batang dark 70% berasal dari daerah mana dan berapa gram?,id,prd-030,produk,1,prd-030,0.2181,prd-030;prd-031;prd-008,True,True,True
+Kecap manis organik dan saus tomat organik ukurannya berapa ml?,id,prd-038;prd-039,produk,1,prd-038,0.2567,prd-038;prd-039;prd-016,True,True,True
+Teh organik apa saja yang ada di katalog Javara?,id,prd-028;prd-029,produk,1,prd-028,0.2485,prd-028;prd-029;faq-06,True,True,True
+What is the price of Organic Coconut Blossom Sugar 250g?,en,prd-003,produk,1,prd-003,0.2575,prd-003;prd-007;prd-016,True,True,True
+Do you sell Sumbawa forest honey and Kelulut honey?,en,prd-017;prd-018,produk,1,prd-017,0.2442,prd-017;prd-018;faq-07,True,True,True
+Which coffee options from Aceh or Flores are in the catalog?,en,prd-024;prd-026,produk,1,prd-026,0.2962,prd-026;prd-024;prd-027,True,True,True
+Tell me about Organic Toasted Coconut Chips,en,prd-008,produk,1,prd-008,0.2529,prd-008;prd-007;prd-003,True,True,True
+Bagaimana cara memesan produk dan pakai voucher di website ini?,id,faq-01;faq-03,faq,1,faq-01,0.2513,faq-01;faq-03;faq-08,True,True,True
+Minimal belanja buat pakai voucher JAVARA10 dan HEMAT15K berapa?,id,faq-03,faq,1,faq-03,0.1935,faq-03;faq-01;faq-02,True,True,True
+Bisa pilih ambil sendiri di toko atau kirim ke rumah?,id,faq-02,faq,1,faq-02,0.1945,faq-02;faq-11;faq-01,True,True,True
+Apakah checkout di website ini memotong saldo asli?,id,faq-08,faq,1,faq-08,0.1817,faq-08;faq-09;faq-05,True,True,True
+Bagaimana cara melihat konfirmasi email setelah checkout?,id,faq-05,faq,1,faq-05,0.198,faq-05;faq-09;faq-12,True,True,True
+Bagaimana cara menyimpan sambal dan bahan kering agar awet?,id,faq-10,faq,1,faq-10,0.2214,faq-10;prd-035;prd-036,True,True,True
+How do I contact the store admin on WhatsApp?,en,faq-04;store-kemang,faq,1,faq-04,0.2454,faq-04;faq-12;store-kemang,True,True,True
+What voucher codes work at checkout?,en,faq-03,faq,1,faq-03,0.2582,faq-03;faq-08;faq-09,True,True,True
+Alamat lengkap dan jam buka Javara Culture Kemang di mana?,id,store-kemang;faq-11,lokasi,1,store-kemang,0.1833,store-kemang;faq-11;faq-02,True,True,True
+Patokan jalan masuk ke Javara Kemang dari Jl. Kemang Raya gimana?,id,store-kemang,lokasi,1,store-kemang,0.2272,store-kemang;faq-11;faq-02,True,True,True
+Where is Javara Culture Kemang and what are the opening hours?,en,store-kemang;faq-11,lokasi,1,store-kemang,0.2027,store-kemang;faq-11;faq-02,True,True,True
+Minta link Google Maps toko Javara Jakarta Selatan dong,id,store-kemang,lokasi,1,store-kemang,0.2013,store-kemang;faq-11;faq-04,True,True,True
